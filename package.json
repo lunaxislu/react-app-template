@@ -1,0 +1,24 @@
+{
+  "name": "react-app-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "node scripts/new-app.mjs",
+    "lint": "oxlint ."
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "@vitejs/plugin-react": "^6.0.5",
+    "oxlint": "^1.78.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.1"
+  }
+}
